@@ -68,11 +68,6 @@ You will also want to read over the `lavaan` documentation and visit the very he
     inspect(fit, 'patterns') 
     inspect(fit, 'coverage')
     
-
-## Next:
-
-## FIML for Missing Data in Lavaan Part 2: Regression Analysis
-
  [1]: http://www.amazon.com/Applied-Missing-Analysis-Methodology-Sciences/dp/1606236393/ref=sr_1_1?s=books&ie=UTF8&qid=1401312750&sr=1-1&keywords=applied%20missing%20data%20analysis
  [2]: http://www.appliedmissingdata.com/
  [3]: http://www.appliedmissingdata.com/book-examples.html
