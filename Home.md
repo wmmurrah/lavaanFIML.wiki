@@ -1,7 +1,7 @@
 # FIML for Missing Data in Lavaan
 
 Full information maximum likelihood is a modern statistical technique for handling missing data. 
-The purpose of this wiki and the accompanying git repository is to take some of the examples related to full information maximum likelihood (FIML) estimation from the Applied Missing Data [website][1], and translate them into code for the R package `lavaan`. The code on the Applied Missing Data website in mostly for Mplus, which is quite expensive. I hope this will give those who don’t have access to Mplus the ability to work through the examples using free and open source software. The website is based on the book entitled [Applied Missing Data Analysis][1] by Craig Enders. The book is both thorough and accessible, and I highly recommend it for those not familiar with the ins and outs of modern missing data techniques. 
+The purpose of this wiki and the accompanying git repository is to take some of the examples related to full information maximum likelihood (FIML) estimation from the Applied Missing Data [website][1], and translate them into code for the R package `lavaan`. The code on the Applied Missing Data website in mostly for Mplus, which is quite expensive software. I hope this will give those who don’t have access to Mplus the ability to work through the examples using free and open source software. The website is based on the book entitled [Applied Missing Data Analysis][1] by Craig Enders. The book is both thorough and accessible, and I highly recommend it for those not familiar with the ins and outs of modern missing data techniques. 
 
 ## Lavaan Examples
 
