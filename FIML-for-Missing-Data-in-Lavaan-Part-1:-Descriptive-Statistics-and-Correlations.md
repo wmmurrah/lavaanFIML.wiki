@@ -1,9 +1,3 @@
-I attended a workshop recently on how to handle missing data given by Craig Enders. Craig is a bit of a guru on the subject, and has published a great book explaining how to use missing data techniques entitled [Applied Missing Data Analysis][1]. The book is both thorough and accessible. He also has an accompanying [website][2] that contains code and data for the examples in the book. This code is primarily in Mplus, which which can be used to handle missing data either with full information maximum likelihood (FIML) or multiple imputation, the two cutting-edge techniques recommended by many experts these days.
-
-While I also use Mplus, I prefer to use R as much as possible. If you want to do multiple imputation in R, you have several options. But until recently, if you wanted to use FIML in R to run basic models (e.g. regression, ANOVA) you were not as fortunate. Things are different now, thanks to a wonderful package called `lavaan`. While there are also other structural equation modeling programs in `R` that can do FIML (e.g. `sem` and `OpenMx`) I find `lavaan` the easiest to learn and best when you don't really need to use latent variables, but need some way to deal with missing data.
-
-The purpose of this and future posts will be to take some of the examples related to FIML from Craig's website, and translate them into `lavaan'. I hope this will give those who don't have access to Mplus (which is very expensive!) the ability to work through the examples using free and open source software.
-
 ## Descriptive Statistics and Correlations
 
 In this first post I start with the basics: how to get descriptive statistics using FIML. The data and code for this example can be found on the [Book Examples][3] page of the website. I also created a github repository with the data and R files, which can be found [here][4]. Remember to replace the file path in the `R` code below with the file path to the folder in which you unzip the data files.
