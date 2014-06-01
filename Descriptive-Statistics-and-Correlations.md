@@ -1,6 +1,6 @@
 In this first post I start with the basics: how to get descriptive statistics using FIML. The data and code for this example can be found on the [Book Examples][3] page of the Applied Missing Data website. I also created a github repository with the data and R files, which can be found [here][4]. Remember to replace the file path in the `R` code below with the file path to the folder in which you unzip the data files.
 
-You will also want to read over the `lavaan` documentation and visit the very helpful `lavaan` [website][5] to take advantage of the tutorials there. With these resources at your disposal, you should be able to use replicate the examples in `lavaan`.
+You will also want to read over the `lavaan` documentation and visit the very helpful `lavaan` [website][5] to take advantage of the tutorials there. With these resources at your disposal, you should be able to use replicate the examples in `lavaan`. 
 
 ## R code
 
