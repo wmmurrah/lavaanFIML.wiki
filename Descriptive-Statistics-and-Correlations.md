@@ -2,14 +2,19 @@ In this first post I start with the basics: how to get descriptive statistics us
 
 You will also want to read over the `lavaan` documentation and visit the very helpful `lavaan` [website][5] to take advantage of the tutorials there. With these resources at your disposal, you should be able to use replicate the examples in `lavaan`.
 
-### R code
+## R code
 
-    #***********************************************************************
-    # section 4.14 Summary Statistics --------------------------------------
-    # Author: William M. Murrah
-    #***********************************************************************
-    # R packages used
-    library(lavaan)
+### Header
+
+I always include a header 
+```
+#***********************************************************************
+# section 4.14 Summary Statistics --------------------------------------
+# Author: William M. Murrah
+#***********************************************************************
+# R packages used
+library(lavaan)
+```
     
     # Import text file into R as a data frame. You can download a zip file
     # of the data from http://www.appliedmissingdata.com/book-examples.html.
