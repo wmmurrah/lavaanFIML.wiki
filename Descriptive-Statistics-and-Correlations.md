@@ -213,11 +213,15 @@ Finally, to get the missing data patterns and covariance coverage output that ca
 
 which leads to the following output:
 
+### Missing Data Patterns
 ```
     age tenure female wbeing jobsat jobprf turnvr iq
 160   1      1      1      1      1      1      1  1
 160   1      1      1      1      0      1      1  1
 160   1      1      1      0      1      1      1  1
+```
+### Covariance Coverage
+```
 
          age   tenure female wbeing jobsat jobprf turnvr iq   
 age      1.000                                                
