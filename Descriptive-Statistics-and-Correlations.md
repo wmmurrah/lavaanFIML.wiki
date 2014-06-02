@@ -39,7 +39,7 @@ The final step in preparing the data is to recode the data values -99, which are
     employee[employee==-99] <- NA
 ```
 ## Create Model Object
-Now that the data is ready, I create a character string with the model using the `lavaan` syntax. For descriptives and correlations I model the mean, variances, and covariance/correlations. 
+Now that the data are ready, I create a character string with the model using the `lavaan` syntax. For descriptives and correlations I model the mean, variances, and covariance/correlations. 
 ```    
     # Create descriptive model object
     model <- '
