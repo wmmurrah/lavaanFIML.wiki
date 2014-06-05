@@ -1,5 +1,4 @@
-
-
+```
 #**************************************************************************
 # Section 4.15 multiple regression ----------------------------------------
 # Author: William M. Murrah
@@ -56,3 +55,4 @@ lavTestWald(fit,  constraints='b1 == 0
 inspect(fit, 'coverage')
 # Missing data patterns
 inspect(fit, 'patterns')
+```
