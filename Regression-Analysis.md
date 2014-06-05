@@ -1,10 +1,16 @@
-text
 
-```
+
 #**************************************************************************
 # Section 4.15 multiple regression ----------------------------------------
 # Author: William M. Murrah
+# Description: This code replicates the section 4.15 example on the 
+#              the appliedmissingdata.com website, which demonstrates
+#              a regression analysis using FIML.
+# Version history ------------------------------------------------------
 #**************************************************************************
+# 2014.06.05: file created.
+#**************************************************************************
+
 # R packages used
 library(lavaan)
 
@@ -50,4 +56,3 @@ lavTestWald(fit,  constraints='b1 == 0
 inspect(fit, 'coverage')
 # Missing data patterns
 inspect(fit, 'patterns')
-```
