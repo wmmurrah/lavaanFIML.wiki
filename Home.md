@@ -10,7 +10,7 @@ The following examples are included on this wiki:
 
 1. [Descriptives and Correlations][3]
 2. [Regression Analysis][4]
-3. Regression Analysis with Auxiliary Variables
+3. [Regression Analysis with Auxiliary Variables][5]
 
 ## License
 
@@ -19,3 +19,4 @@ This code is free and open source software, licensed under GPL.
 [2]: http://www.amazon.com/Applied-Missing-Analysis-Methodology-Sciences/dp/1606236393/ref=sr_1_1?s=books&ie=UTF8&qid=1401312750&sr=1-1&keywords=applied%20missing%20data%20analysis
 [3]: https://github.com/wmmurrah/lavaanFIML/wiki/Descriptive-Statistics-and-Correlations
 [4]: https://github.com/wmmurrah/lavaanFIML/wiki/Regression-Analysis
+[5]: https://github.com/wmmurrah/lavaanFIML/wiki/Regression-Analysis
