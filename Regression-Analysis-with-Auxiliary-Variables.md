@@ -1,0 +1,1 @@
+This tutorial demonstrates how to use auxiliary variables in a regression model using FIML to deal with missing data. Auxiliary variables are variables that are not part of the substantial model, but are thought to contain information related to missingness in one or more variable in the model. 
