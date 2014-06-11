@@ -111,6 +111,3 @@ $p.value
 
 <p>There you have it! Regression with FIML in R. But, what if you have variables that you are not interested in incorporating in your model, but may have information about the missingness in the variables that are in your model? I will talk about that in the next post.</p>
 
-<h2>Next Post</h2>
-
-<h3>FIML For Missing Data in Lavaan Part 3: Regression Analysis with Auxiliary Variables</h3>
