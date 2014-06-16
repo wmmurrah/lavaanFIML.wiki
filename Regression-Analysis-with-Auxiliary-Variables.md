@@ -6,7 +6,7 @@ This tutorial demonstrates how to use auxiliary variables in a regression model 
 
 <p>I recently attended a workshop where Craig showed us how to use the auxiliary command in Mplus to make use of auxiliary variables. However, <code>lavaan</code> does not have this option. He also showed us what he call a 'brute force' method to include auxiliary variables in Mplus. Here is how to do it in <code>lavaan</code>.</p>
 
-<h1>Brute Force Method</h1>
+## Brute Force Method
 
 <p>This model is the same as used in my last post, where <strong>job performance</strong> (jobperf) is regressed on <strong>wellbeing</strong> (wbeing) and <strong>job satisfaction</strong> (jobsat). In this example these three variables are the only ones which we want to model. However, <strong>tenure</strong> and <strong>IQ</strong> are related to missingness in these variables. So, we want to use them to help us better estimate our model of interest. If we included them as predictors in the regression model, it would allow us to use all the available information in these five variables, but it would change the model substantially. We can use auxiliary variables to better estimate the original model.</p>
 
