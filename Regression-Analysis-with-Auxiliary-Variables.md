@@ -63,7 +63,7 @@ lavTestWald(fit,
              b2 == 0')
 ```
 
-### Using <strong>auxiliary</strong> Command in <code>semTools
+## Using **auxiliary** Command in <code>semTools
 
 <p>First, load the <strong>semTools</strong> package</p>
 ```
