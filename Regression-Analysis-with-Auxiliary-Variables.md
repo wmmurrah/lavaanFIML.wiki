@@ -10,7 +10,7 @@ This tutorial demonstrates how to use auxiliary variables in a regression model 
 
 <p>This model is the same as used in my last post, where <strong>job performance</strong> (jobperf) is regressed on <strong>wellbeing</strong> (wbeing) and <strong>job satisfaction</strong> (jobsat). In this example these three variables are the only ones which we want to model. However, <strong>tenure</strong> and <strong>IQ</strong> are related to missingness in these variables. So, we want to use them to help us better estimate our model of interest. If we included them as predictors in the regression model, it would allow us to use all the available information in these five variables, but it would change the model substantially. We can use auxiliary variables to better estimate the original model.</p>
 
-<h2>Import Data</h2>
+### Import Data
 
 <p>First we import data, name the variables, and recode the -99's to <code>NA</code>.</p>
 ```
@@ -19,20 +19,20 @@ This tutorial demonstrates how to use auxiliary variables in a regression model 
 # R packages used
 library(lavaan)
 ```
-## Import text file into R as a data frame.
+### Import text file into R as a data frame.
 ```
 employee <- read.table("path/to/file/employee.dat")
 ```
-## Assign names to variables.
+### Assign names to variables.
 ```
 names(employee) <- c("id", "age", "tenure", "female", "wbeing", "jobsat", 
                  "jobperf", "turnover", "iq")
 ```
-## Replace all missing values (-99) with R missing value character 'NA'.
+### Replace all missing values (-99) with R missing value character 'NA'.
     employee[employee==-99] &amp;lt;- NA
 
 
-<h2>Create Regression Model Object (Brute Force)</h2>
+### Create Regression Model Object (Brute Force)
 
 <p>Basically, the brute force method entails correlating the auxiliary variables with other auxiliary variable, the predictors, and the residuals for the outcome variable.</p>
 ```
@@ -47,7 +47,7 @@ turnover ~~ iq
 '
 ```
 
-<h1>Fit and Summarize the Model</h1>
+### Fit and Summarize the Model
 
 ```
 fit <- sem(model, employee, missing='fiml', fixed.x=FALSE, 
@@ -55,7 +55,7 @@ fit <- sem(model, employee, missing='fiml', fixed.x=FALSE,
 summary(fit, fit.measures=TRUE, rsquare=T, standardize=T)
 ```
 
-## Wald test
+### Wald test
 
 <p>Just as we did in the previous post.</p>
 ```
@@ -64,34 +64,35 @@ lavTestWald(fit,
              b2 == 0')
 ```
 
-<h2>Using <strong>auxiliary</strong> Command in <code>semTools</h2>
+### Using <strong>auxiliary</strong> Command in <code>semTools
 
 <p>First, load the <strong>semTools</strong> package</p>
 ```
 library(semTools)
 ```
 
-<h2>Create Regression Model Object</h2>
+### Create Regression Model Object
 
 <p>Next, create a model object with just the model of interest</p>
-
-<pre><code>model2 <- '
+```
+model2 <- '
 jobperf ~ wbeing + jobsat
 '
-</code></pre>
+```
 
 <p>Then, create a vector of the names of the auxiliary variables</p>
 
-<pre><code>aux.vars <- c('turnover', 'iq')
-</code></pre>
+```
+aux.vars <- c('turnover', 'iq')
+```
 
-<h2>Fit the Model</h2>
+### Fit the Model
 
 <p>Then, fit the model to the new model object.</p>
 
-<pre><code>fit2 <- sem(model2, employee, missing='fiml', meanstructure=TRUE, fixed.x=FALSE)
-</code></pre>
-
+```
+fit2 <- sem(model2, employee, missing='fiml', meanstructure=TRUE, fixed.x=FALSE)
+```
 <p>Using this model object,  fit another model that incorporates the auxiliary variables using the <strong>sem.auxiliary</strong> function from the <code>semTools</code> package.</p>
 
 <pre><code>auxfit <- sem.auxiliary(model=fit2, aux=aux.vars, data=employee)
@@ -99,7 +100,8 @@ jobperf ~ wbeing + jobsat
 
 <p>Finally, summarize the model object that includes the auxiliary variables.</p>
 
-<pre><code>summary(auxfit, fit.measures=TRUE, rsquare=TRUE, standardize=TRUE)
-</code></pre>
+```
+summary(auxfit, fit.measures=TRUE, rsquare=TRUE, standardize=TRUE)
+```
 
-<p>There you have it! Two way to use auxiliary variables in a regression model using <code>lavaan</code>.</p>
+There you have it! Two way to use auxiliary variables in a regression model using <code>lavaan</code>.
