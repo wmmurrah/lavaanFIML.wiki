@@ -4,7 +4,7 @@ This tutorial demonstrates how to use auxiliary variables in a regression model 
 
 <p>Mplus allows you to use auxiliary variable when using FIML to include variables that help estimate missing values with variables that are not part of the analytic model. There may be variables that are correlated with variables with missing values or variables that are predictive of missing. However, these auxiliary variable are not part of the model you wish to estimate. See Craig's book <a href="http://www.amazon.com/Applied-Missing-Analysis-Methodology-Sciences/dp/1606236393/ref=sr_1_1?ie=UTF8&amp;qid=1402932586&amp;sr=8-1&amp;keywords=applied%20missing%20data%20analysis">Applied Missing Data Analysis</a> for more information about auxiliary variables.</p>
 
-<p>I recently attended a workshop where Craig showed us how to use the auxiliary command in Mplus to make use of auxiliary variables. However, <code>lavaan</code> does not have this option. He also showed us what he call a 'brute force' method to include auxiliary variables in Mplus. Here is how to do it in <code>lavaan</code>.</p>
+<p>I attended a workshop where Craig showed us how to use the auxiliary command in Mplus to make use of auxiliary variables. However, <code>lavaan</code> does not have this option. He also showed us what he call a 'brute force' method to include auxiliary variables in Mplus. Here is how to do it in <code>lavaan</code>.</p>
 
 ## Brute Force Method
 
