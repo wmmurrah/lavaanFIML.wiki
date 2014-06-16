@@ -18,19 +18,18 @@ This tutorial demonstrates how to use auxiliary variables in a regression model 
 
 # R packages used
 library(lavaan)
-```
-### Import text file into R as a data frame.
-```
+# Import text file into R as a data frame.
+
 employee <- read.table("path/to/file/employee.dat")
-```
-### Assign names to variables.
-```
+
+# Assign names to variables.
+
 names(employee) <- c("id", "age", "tenure", "female", "wbeing", "jobsat", 
                  "jobperf", "turnover", "iq")
-```
-### Replace all missing values (-99) with R missing value character 'NA'.
-    employee[employee==-99] &amp;lt;- NA
 
+# Replace all missing values (-99) with R missing value character 'NA'.
+    employee[employee==-99] &amp;lt;- NA
+```
 
 ### Create Regression Model Object (Brute Force)
 
