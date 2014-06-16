@@ -21,11 +21,11 @@ library(lavaan)
 ```
 ## Import text file into R as a data frame.
 ```
-employee &amp;lt;- read.table("path/to/file/employee.dat")
+employee <- read.table("path/to/file/employee.dat")
 ```
 ## Assign names to variables.
 ```
-names(employee) &amp;lt;- c("id", "age", "tenure", "female", "wbeing", "jobsat", 
+names(employee) <- c("id", "age", "tenure", "female", "wbeing", "jobsat", 
                  "jobperf", "turnover", "iq")
 ```
 ## Replace all missing values (-99) with R missing value character 'NA'.
@@ -37,7 +37,7 @@ names(employee) &amp;lt;- c("id", "age", "tenure", "female", "wbeing", "jobsat",
 <p>Basically, the brute force method entails correlating the auxiliary variables with other auxiliary variable, the predictors, and the residuals for the outcome variable.</p>
 ```
 # The b1* and b2* are labels used in the Wald test below
-model &lt;- '
+model <- '
 jobperf ~ b1*wbeing + b2*jobsat
 wbeing ~~ jobsat
 wbeing ~~ turnover + iq
@@ -50,7 +50,7 @@ turnover ~~ iq
 <h1>Fit and Summarize the Model</h1>
 
 ```
-fit &lt;- sem(model, employee, missing='fiml', fixed.x=FALSE, 
+fit <- sem(model, employee, missing='fiml', fixed.x=FALSE, 
            meanstructure=TRUE)
 summary(fit, fit.measures=TRUE, rsquare=T, standardize=T)
 ```
@@ -75,26 +75,26 @@ library(semTools)
 
 <p>Next, create a model object with just the model of interest</p>
 
-<pre><code>model2 &lt;- '
+<pre><code>model2 <- '
 jobperf ~ wbeing + jobsat
 '
 </code></pre>
 
 <p>Then, create a vector of the names of the auxiliary variables</p>
 
-<pre><code>aux.vars &lt;- c('turnover', 'iq')
+<pre><code>aux.vars <- c('turnover', 'iq')
 </code></pre>
 
 <h2>Fit the Model</h2>
 
 <p>Then, fit the model to the new model object.</p>
 
-<pre><code>fit2 &lt;- sem(model2, employee, missing='fiml', meanstructure=TRUE, fixed.x=FALSE)
+<pre><code>fit2 <- sem(model2, employee, missing='fiml', meanstructure=TRUE, fixed.x=FALSE)
 </code></pre>
 
 <p>Using this model object,  fit another model that incorporates the auxiliary variables using the <strong>sem.auxiliary</strong> function from the <code>semTools</code> package.</p>
 
-<pre><code>auxfit &lt;- sem.auxiliary(model=fit2, aux=aux.vars, data=employee)
+<pre><code>auxfit <- sem.auxiliary(model=fit2, aux=aux.vars, data=employee)
 </code></pre>
 
 <p>Finally, summarize the model object that includes the auxiliary variables.</p>
