@@ -21,3 +21,4 @@ This code is free and open source software, licensed under GPL.
 [3]: https://github.com/wmmurrah/lavaanFIML/wiki/Descriptive-Statistics-and-Correlations
 [4]: https://github.com/wmmurrah/lavaanFIML/wiki/Regression-Analysis
 [5]: https://github.com/wmmurrah/lavaanFIML/wiki/Regression-Analysis-with-Auxiliary-Variables
+[6]: https://github.com/wmmurrah/lavaanFIML/wiki/Regression-Analysis-with-Interaction---Continuous-Moderator
