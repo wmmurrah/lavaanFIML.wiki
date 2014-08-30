@@ -23,5 +23,5 @@ This code is free and open source software, licensed under GPL.
 [4]: https://github.com/wmmurrah/lavaanFIML/wiki/2.-Regression-Analysis
 [5]: https://github.com/wmmurrah/lavaanFIML/wiki/3.-Regression-Analysis-with-Auxiliary-Variables
 [6]: https://github.com/wmmurrah/lavaanFIML/wiki/4.-Regression-Analysis-with-Interaction:-Continuous-Moderator
-[7]: https://github.com/wmmurrah/lavaanFIML/wiki/5.-Regression-Analysis-with-Interaction---Categorical-Moderator
+[7]: https://github.com/wmmurrah/lavaanFIML/wiki/5.-Regression-Analysis-with-Interaction:-Categorical-Moderator
 
