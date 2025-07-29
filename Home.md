@@ -8,7 +8,7 @@ The purpose of this wiki and the accompanying git repository is to take some of 
 
 The following examples are included on this wiki:  
 
-1. [Descriptives and Correlations][3]
+1. Descriptives and Correlations^[3]
 2. [Regression Analysis][4]
 3. [Regression Analysis with Auxiliary Variables][5]
 4. [Regression Analysis with Interaction - Continuous Moderator][6]
