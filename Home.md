@@ -17,7 +17,7 @@ The following examples are included on this wiki:
 ## License
 
 This code is free and open source software, licensed under GPL.  
-[1]: http://www.appliedmissingdata.com/.  
+[^1]: http://www.appliedmissingdata.com/.  
 [2]: http://www.amazon.com/Applied-Missing-Analysis-Methodology-Sciences/dp/1606236393/ref=sr_1_1?s=books&ie=UTF8&qid=1401312750&sr=1-1&keywords=applied%20missing%20data%20analysis.  
 [3]: https://github.com/wmmurrah/lavaanFIML/wiki/1.-Descriptive-Statistics-and-Correlations.   
 [4]: https://github.com/wmmurrah/lavaanFIML/wiki/2.-Regression-Analysis.  
